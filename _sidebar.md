@@ -29,7 +29,7 @@
 > > - [App Setting Configurations](app-setting-config)
 > > - [Using Key-Vaults](key-vaults)
 > > - [Deplyments to Regions](region-deployments)
-> > - [Multiple Deployment Strategies]()
+> > - [Multiple Deployment Strategies](deployment-strategy)
 > > - [Release Versioning](release-versioning)
 > - Alerts & Monitoring
 > > - [Application Insight Logging](application-insight)
