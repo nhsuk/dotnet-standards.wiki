@@ -7,5 +7,5 @@ Code review is the act of consciously and systematically convening with one’s 
 - Make sure your changes buils the project fine and all old and new test cases are passing before sending it for code review.
 - Make sure you attend all the comments given by reviewer.
 
-# setup / Configuration
+# Setup / Configuration
 - [TODO] add any special setup required.
