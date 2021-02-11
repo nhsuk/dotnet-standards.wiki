@@ -36,7 +36,9 @@
 > > - [Splunk Logging](splunk-logging)
 > > - [Pingdom Alerts](pingdom-alerts)
 > > > [Project Dashboard](project-dashboard)
+
 > > > [IoC Pipelines](terraform-modules)
+
 > > > [Data Factory](data-factory)
 > - Training
 > > - [Pluralsight](pluralsight)
