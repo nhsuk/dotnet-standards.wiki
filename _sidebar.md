@@ -38,3 +38,7 @@
 > - [Project Dashboard](project-dashboard)
 > - [IoC Pipelines](terraform-modules)
 > - [Data Factory](data-factory)
+> - Training
+> > - [Pluralsight](pluralsight)
+> > - [Microsoft - Enterprise skills initiative](microsoft-training-portal)
+> > - [Safari books](safari-books)
