@@ -6,6 +6,7 @@
 
 ## Setup / Configuration
 - [TODO] _Any required setup to configure acceptance testing in build/deployment pipelines_
+- Test automation configuration - [confluence document](https://nhsd-confluence.digital.nhs.uk/pages/viewpage.action?pageId=163235300)
 
 ## Benifits of Acceptance Testing
 - Validates whether business requirements are met as defined in the user stories
