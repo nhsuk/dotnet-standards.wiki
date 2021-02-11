@@ -18,26 +18,26 @@
 > > - [Run Book](run-book)
 > > - [Confluence](confluence)
 > - Azure DevOps 
-> > Repositories
+> > > Repositories
 > > - [Branch Poicies](branch-policies)
 > > - [Pull request strategies](pull-request-strategies)
 > > - [Code review strategies](code-review-strategies)
-> - Build Pipelines
+> > > Build Pipelines
 > > - [Sonaqube Gateway](sonarqube-gateway)
 > > - [Test Coverage Report](test-coverage-report)
-> - Release Pipelines
+> > > Release Pipelines
 > > - [App Setting Configurations](app-setting-config)
 > > - [Using Key-Vaults](key-vaults)
 > > - [Deplyments to Regions](region-deployments)
 > > - [Multiple Deployment Strategies](deployment-strategy)
 > > - [Release Versioning](release-versioning)
-> - Alerts & Monitoring
+> > > Alerts & Monitoring
 > > - [Application Insight Logging](application-insight)
 > > - [Splunk Logging](splunk-logging)
 > > - [Pingdom Alerts](pingdom-alerts)
-> - [Project Dashboard](project-dashboard)
-> - [IoC Pipelines](terraform-modules)
-> - [Data Factory](data-factory)
+> > > [Project Dashboard](project-dashboard)
+> > > [IoC Pipelines](terraform-modules)
+> > > [Data Factory](data-factory)
 > - Training
 > > - [Pluralsight](pluralsight)
 > > - [Microsoft - Enterprise skills initiative](microsoft-training-portal)
