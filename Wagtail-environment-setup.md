@@ -16,6 +16,7 @@ You need to install software on which to run your virtual machine - VirtualBox. 
 1. Choose VDI (VirtualBox Disk Image), click Next. 
 1. Choose Fixed size, click Next. 
 1. Choose a disk size of 20GB. If you don't have sufficient disk space for this then choose the largest disk size that you can. Click Create. 
+
 Your virtual machine will now be created.
 ## Download an Ubuntu iso image
 You can download an Ubuntu iso image [here.](https://ubuntu.com/download/desktop)  It is recommended that you down the latest LTS (Long Term Support) image (at time of writing this is Ubuntu 20.04.2.0 LTS).
