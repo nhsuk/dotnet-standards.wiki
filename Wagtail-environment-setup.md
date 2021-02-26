@@ -1,0 +1,1 @@
+This page gives detail on how to set up a development environment for Wagtail CMS.
