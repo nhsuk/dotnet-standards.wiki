@@ -24,9 +24,13 @@ You can download an Ubuntu iso image [here.](https://ubuntu.com/download/desktop
 Start the virtual machine that you have just created. You will be asked to select a startup disk. Choose the Ubuntu iso image that you downloaded earlier. Ubuntu will now install itself onto the virtual machine. Make sure you choose the **Install Ubuntu** option. Choose other options as appropriate.
 ## Fix screen resize issues
 Now that Ubuntu is installed, you'll need to fix the screen resizing issue. 
-In a terminal window, within your virtual machine, run the following command:
-`sudo apt install dkms build-essential linux-headers-generic`
-From the VirtualBox _Devices_ menu select _Install Guest Additions CD image_ . Click _Run_ when asked if you'd like to run it. Enter the password that you created when you installed Ubuntu. When the software has completed installing restart the virtual machine. Screen resizing should now work correctly.
+1. In a terminal window, within your virtual machine, run the following command:
+1. `sudo apt install dkms build-essential linux-headers-generic`
+1. From the VirtualBox _Devices_ menu select _Install Guest Additions CD image_ .
+1.  Click _Run_ when asked if you'd like to run it. 
+1. Enter the password that you created when you installed Ubuntu. When the software has completed installing restart the virtual machine. 
+
+Screen resizing should now work correctly.
 
 
 # Set up a development environment
