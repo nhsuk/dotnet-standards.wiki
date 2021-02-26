@@ -8,7 +8,15 @@ First you'll need to install and set up a virtual machine on which to run your d
 You need to install software on which to run your virtual machine - VirtualBox. You can download VirtualBox [here](https://www.virtualbox.org/) . It is recommended that the minimum version that you install is 6 (versions prior to 6 are more likely to encounter problems with hyper-v). 
 
 ## Create a virtual machine in VirtualBox
-Start VirtualBox, from the Machine menu select New. Give the VM a name, choose a Machine Folder, select Linux as Type and select Ubuntu 64-bit as version, click Next. Give the VM as much memory as you can, move the slider to the right, close to the end of the green bar, click Next. Choose Create a virtual hard disk now, click Create. Choose VDI (VirtualBox Disk Image), click Next. Choose Fixed size, click Next. Choose a disk size of 20GB. If you don't have sufficient disk space for this then choose the largest disk size that you can. Click Create. Your virtual machine will now be created.
+1. Start VirtualBox.
+1. Machine menu select New. 
+1. Give the VM a name, choose a Machine Folder, select Linux as Type and select Ubuntu 64-bit as version, click Next. 
+1. Give the VM as much memory as you can, move the slider to the right, close to the end of the green bar, click Next. 
+1. Choose Create a virtual hard disk now, click Create. 
+1. Choose VDI (VirtualBox Disk Image), click Next. 
+1. Choose Fixed size, click Next. 
+1. Choose a disk size of 20GB. If you don't have sufficient disk space for this then choose the largest disk size that you can. Click Create. 
+Your virtual machine will now be created.
 ## Download an Ubuntu iso image
 You can download an Ubuntu iso image [here.](https://ubuntu.com/download/desktop)  It is recommended that you down the latest LTS (Long Term Support) image (at time of writing this is Ubuntu 20.04.2.0 LTS).
 ## Install the operating system
