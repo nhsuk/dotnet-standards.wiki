@@ -32,32 +32,32 @@ Now that Ubuntu is installed, you'll need to fix the screen resizing issue.
 
 Screen resizing should now work correctly.
 
-
 # Set up a development environment
 All of the setup for the development environment should be carried out within the virtual machine that you have created using the above steps.
 ## Install Wagtail
-Wagtail is a django based cms
-In a terminal window use the following command to install Wagtail
+Wagtail is a django based cms<br>
+In a terminal window use the following command to install Wagtail<br>
 `pip install wagtail`
 ## Install Postgres
-Postgres is a SQL database
-In a terminal window use the following command to install postgres
+Postgres is a SQL database<br>
+In a terminal window use the following command to install postgres<br>
 `sudo apt install postgresql libpq-dev postgresql-client postgresql-client-common`
 ## Install psycopg2
-psycopg2 is a postgres SQL database adapter for python
-In a terminal window use the following command to install pyscopg2
+psycopg2 is a postgres SQL database adapter for python<br>
+In a terminal window use the following command to install pyscopg2<br>
 `pip install psycopg2`
 ## Install pgAdmin
-pgAdmin is a web based UI for postgres
+pgAdmin is a web based UI for postgres<br>
 Follow the instructions [here](https://www.pgadmin.org/download/pgadmin-4-apt/) to install pgAdmin
 ## Install Visual Studio Code
-Visual Studio Code is an integrated development environment.
-In a terminal window use the following command to install Visual Studio Code
+Visual Studio Code is an integrated development environment.<br>
+In a terminal window use the following command to install Visual Studio Code<br>
 `sudo snap install --classic code`
 # Getting a copy of the code base
-You'll need to get access to the nhsuk git repository on azure
-Browse to the nhsuk git repository [here](https://dev.azure.com/nhsuk). Your logon credentials will be <firstname>.<lastname>@nhschoices.net. If you don't know the password to your nhschoices email address, contact NHS Website Service Desk at nhswebsite.servicedesk@nhs.net or 0300 303 5444.
-Once you can log into the nhsuk git repository if you are setup as a Stakeholder, then you will need to be added as a Basic User - contact Keith Moyo on Slack, he will be able to do this for you.
+You'll need to get access to the nhsuk git repository on azure.<br>
+1. Browse to the nhsuk git repository [here](https://dev.azure.com/nhsuk). 
+1. Your logon credentials will be <firstname>.<lastname>@nhschoices.net. If you don't know the password to your nhschoices email address, contact NHS Website Service Desk at nhswebsite.servicedesk@nhs.net or 0300 303 5444.
+1. Once you can log into the nhsuk git repository if you are setup as a Stakeholder, then you will need to be added as a Basic User - contact Keith Moyo on Slack, he will be able to do this for you.
 
 
 
