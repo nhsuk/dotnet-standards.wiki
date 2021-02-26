@@ -61,6 +61,16 @@ You'll need to get access to the nhsuk git repository on azure.<br>
 # Install packages
 You will need certain packages installed for developing in Wagtail. All of the following command are run in a terminal window.
 ## Install python3.9
+1. `sudo apt update`
+1. `sudo apt install software-properties-common`
+1. `sudo add-apt-repository ppa:deadsnakes/ppa`
+1. `sudo apt install python3.9`
+1. `sudo apt install python3.9-dev `(this is needed to be able to build pyscopg2 later)
+1. `sudo apt install python3.9-venv` (might be required for virtual environment stuff)
+## Install other packages
+* `sudo apt install git`
+* `sudo apt install python3-pip`
+* `sudo apt install npm`
 
 
 
