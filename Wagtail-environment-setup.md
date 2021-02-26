@@ -49,6 +49,11 @@ In a terminal window use the following command to install pyscopg2<br>
 ## Install pgAdmin
 pgAdmin is a web based UI for postgres<br>
 Follow the instructions [here](https://www.pgadmin.org/download/pgadmin-4-apt/) to install pgAdmin
+### Create wagtail database
+Now that postres and pgAdmin are installed, create a database called wagtail.<br>
+1. Start pgAdmin and login.
+1. Add New Server - select the postgres instance that you created earlier.
+1. On the new server > Databases, right click and select Create. Give the new database a name of wagtail .
 ## Install Visual Studio Code
 Visual Studio Code is an integrated development environment.<br>
 In a terminal window use the following command to install Visual Studio Code<br>
