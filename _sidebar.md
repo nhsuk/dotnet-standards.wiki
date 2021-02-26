@@ -44,3 +44,6 @@
 > > - [Pluralsight](pluralsight)
 > > - [Microsoft - Enterprise skills initiative](microsoft-training-portal)
 > > - [Safari books](safari-books)
+
+> - Environment Setup
+> > - [Wagtail environment setup])(Wagtail-environment-setup)
