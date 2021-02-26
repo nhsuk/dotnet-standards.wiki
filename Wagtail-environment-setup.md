@@ -58,6 +58,10 @@ You'll need to get access to the nhsuk git repository on azure.<br>
 1. Browse to the nhsuk git repository [here](https://dev.azure.com/nhsuk). 
 1. Your logon credentials will be <firstname>.<lastname>@nhschoices.net. If you don't know the password to your nhschoices email address, contact NHS Website Service Desk at nhswebsite.servicedesk@nhs.net or 0300 303 5444.
 1. Once you can log into the nhsuk git repository if you are setup as a Stakeholder, then you will need to be added as a Basic User - contact Keith Moyo on Slack, he will be able to do this for you.
+# Install packages
+You will need certain packages installed for developing in Wagtail. All of the following command are run in a terminal window.
+## Install python3.9
+
 
 
 
