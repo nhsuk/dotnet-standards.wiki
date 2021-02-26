@@ -46,4 +46,4 @@
 > > - [Safari books](safari-books)
 
 > - Environment Setup
-> > - [Wagtail environment setup])(Wagtail-environment-setup)
+> > - [Wagtail environment setup](Wagtail-environment-setup)
