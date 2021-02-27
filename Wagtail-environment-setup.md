@@ -58,6 +58,19 @@ Now that postres and pgAdmin are installed, create a database called wagtail.<br
 Visual Studio Code is an integrated development environment.<br>
 In a terminal window use the following command to install Visual Studio Code<br>
 `sudo snap install --classic code`
+### Set up Black
+Black is a python code formatter.<br>
+1. In a terminal window use the following command to install black
+1. `pip install black`
+1. In Visual Studio Code, _File_ menu choose _Preferences_ > _Settings_
+1. Choose _Text Editor_ > _Formatting_ and check the _Save Of Format_ check box
+1. Choose _Extensions_ > _Python_, choose _black_ in the _Formatting:Provider_ drop down
+### Set up Flake8
+Flake8 is a python library which checks code against the pep8 coding standard.<br>
+1. In Visual Studio Code, _File_ menu choose _Preferences_ > _Settings_
+1. Choose _Extensions_ > _Python_, check the _Linting:Enabled_ check box
+1. Check the Linting:Flake8 Enabled check box
+1. Check the Linting:Lint On Save check box
 # Getting a copy of the code base
 You'll need to get access to the nhsuk git repository on azure.<br>
 1. Browse to the nhsuk git repository [here](https://dev.azure.com/nhsuk). 
