@@ -89,6 +89,32 @@ You will need certain packages installed for developing in Wagtail. All of the f
 * `sudo apt install git`
 * `sudo apt install python3-pip`
 * `sudo apt install npm`
+# Running Wagtail
+In a terminal window change directory to the nhsuk.nhsuk-cms folder
+## First time
+The first time that you run Wagtail cms you will need to build the front end<br>
+`cd frontend`
+`npm install`
+`npm run build`
+`cd ..`
+## Install pipenv
+You will need to install pipenv if you don't already have it<br>
+`sudo pip3 install pipenv==2020.11.15`
+## Setup the environment
+pipenv install --ignore-pipfile
+cp example.env .env
+## Setup the database
+`pipenv shell`
+`python manage.py migrate`
+`python manage.py createsuperuser` (user wagtail, password wagtail)
+`python manage.py create_test_data`
+## Run Wagtail server
+`python manage.py runserver`<br>
+You should now be able to browse to http://localhost:8000 and see the nhsuk Wagtail site
+
+In a terminal window change directory to the nhsuk.nhsuk-cms folder and use the following commands<br>
+
+
 
 
 
