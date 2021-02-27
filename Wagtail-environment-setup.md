@@ -111,6 +111,22 @@ You will need to install pipenv if you don't already have it<br>
 ## Run Wagtail server
 `python manage.py runserver`<br>
 You should now be able to browse to [http://localhost:8000](http://localhost:8000) and see the nhsuk Wagtail site
+# Running Wagtail with Kubernetes
+# Useful tips
+## Add credential manager to git
+Adding a credential manager to git will save you from having to repeatedly enter a password for Azure DevOps<br>
+In a terminal window use the following commands
+1. `sudo apt install libsecret-1-0 libsecret-1-dev`
+1. `cd /usr/share/doc/git/contrib/credential/libsecret`
+1. `sudo make`
+1. `git config --global credential.helper /usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret`
+## Run unit tests in Visual Studio Code
+To get unit tests to work within Visual Studio Code you will need to select python within you pipenv environment<br>
+In Visual Studio Code do the following
+1. _Ctrl + P_
+1. Type _Python: Select Interpreter_
+1. Select the python in you pipenv environment
+# Other options
 
 
 
