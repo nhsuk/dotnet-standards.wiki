@@ -7,7 +7,7 @@
 - [Installation Guide](https://www.jetbrains.com/help/resharper/Installation_Guide.html#admin)
 - Steps to configure resharper
 
-## Benifits of using resharper
+## Benefits of using resharper
 - Code quality analysis
 - Eliminate errors and code smells
 - Code generation
