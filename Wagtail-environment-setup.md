@@ -112,6 +112,7 @@ You will need to install pipenv if you don't already have it<br>
 `python manage.py runserver`<br>
 You should now be able to browse to [http://localhost:8000](http://localhost:8000) and see the nhsuk Wagtail site
 # Running Wagtail with Kubernetes
+In the live environment Wagtail runs in a Docker containers, which are managed by Kubernetes. To run Wagtail code in Docker containers in your development environment you'll need a few things installed. You'll need Docker installed see [here](https://docs.docker.com/engine/install/ubuntu/) for details. You'll also need [Helm ](https://helm.sh/docs/intro/quickstart/) and [Skaffold](https://skaffold.dev/docs/install/) installed. You can install Kubernetes, but I set up using [Minikube](https://skaffold.dev/docs/install/).Once you have all of those components installed, change directory to you nhsuk/nhsuk.nhsuk-cms folder. type `minikube start` and wait for the minikube cluster to start. Now type `skaffold dev --port-forward` and wait for scaffold to deploy. You should now be able to browse to http//127.0.0.1:8000 and see the NHSuk site running locally in your minikube cluster.
 # Useful tips
 ## Add credential manager to git
 Adding a credential manager to git will save you from having to repeatedly enter a password for Azure DevOps<br>
