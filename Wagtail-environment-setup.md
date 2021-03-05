@@ -127,6 +127,12 @@ In Visual Studio Code do the following
 1. Type _Python: Select Interpreter_
 1. Select the python in you pipenv environment
 # Other options
+## Windows Only
+It is possible to set up a Wagtail development environment in Windows. You can use VS Code or Visual Studio. You may need to install python and utilities such as git. If you plan on running docker/kubernetes on Windows you'll need to install Docker Desktop. In order to do this you'll need to be running Windows Professional or Enterprise. You'll need to configure Hyper-V. There have been some issues with running VirtualBox while having Hyper-V enabled, but it is possible to get this combination running.
+## Windows and WSL2
+It is possible to set up a Wagtail development environment using Windows (where you will run Visual Studio) and WSL2, where the python code resides. This setup has been shown to work, but the setup was not the easiest.
+## Linux machine
+If you have access to a PC/laptop running linux then you can follow the instructions about, for setting up your environment in a VM. The setup is the same. I've tried setting up the Wagtail development environment on a Raspberry Pi4 running Ubuntu. The setup on the Raspberry Pi is slightly different, due to the ARM archetecture you'll need different builds of code, but everything does work, including VS Code. NB Even an overclocked RPi4 with 8GB ram, the desktop experience is not very fast.
 
 
 
